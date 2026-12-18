@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ejercicios de JavaScript</title>
+  <style>
+    body {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 45px 20px;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: linear-gradient(135deg, #432c85, #168aad);
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+
+    h1, .intro {
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      font-size: 2.2rem;
+    }
+
+    .intro {
+      margin-bottom: 30px;
+      color: #e6f4ff;
+    }
+
+    .ejercicios {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .casilla {
+      display: block;
+      padding: 18px 22px;
+      border: 2px solid #ffffff80;
+      border-radius: 14px;
+      background: #ffffff;
+      color: #38266f;
+      text-decoration: none;
+      font-size: 1.1rem;
+      font-weight: bold;
+      box-shadow: 0 5px 12px #18204455;
+      transition: transform 0.15s, background 0.15s;
+    }
+
+    .casilla:hover {
+      transform: translateY(-2px);
+      background: #e9f8ff;
+    }
+
+    .numero {
+      display: inline-block;
+      width: 32px;
+      height: 32px;
+      margin-right: 12px;
+      border-radius: 50%;
+      background: #168aad;
+      color: white;
+      line-height: 32px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>Ejercicios de JavaScript</h1>
+  <p class="intro">Elige una casilla para abrir un ejercicio</p>
+
+  <main class="ejercicios">
+    <a class="casilla" href="saludo_js.html"><span class="numero">1</span>Saludo</a>
+    <a class="casilla" href="operaciones_js.html"><span class="numero">2</span>Operaciones</a>
+    <a class="casilla" href="notaBasica_js.html"><span class="numero">3</span>Nota básica</a>
+    <a class="casilla" href="notaNominal_js.html"><span class="numero">4</span>Nota nominal</a>
+    <a class="casilla" href="repeticiones_js.html"><span class="numero">5</span>Repeticiones</a>
+  </main>
+</body>
+</html>

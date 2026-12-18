@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Repeticiones</title>
+</head>
+<body>
+  <a href="index.html" style="display:inline-block;padding:10px 16px;background:#432c85;color:white;border-radius:10px;text-decoration:none;font-weight:bold;">← Página principal</a>
+  <script>
+    let primero = Number(prompt("Introduce el primer número:"));
+    let segundo = Number(prompt("Introduce el segundo número:"));
+
+    if (primero <= segundo) {
+      for (let numero = primero; numero <= segundo; numero++) {
+        alert(numero);
+      }
+    } else {
+      for (let numero = primero; numero >= segundo; numero--) {
+        alert(numero);
+      }
+    }
+  </script>
+</body>
+</html>

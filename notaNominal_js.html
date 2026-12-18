@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Nota nominal</title>
+</head>
+<body>
+  <a href="index.html" style="display:inline-block;padding:10px 16px;background:#432c85;color:white;border-radius:10px;text-decoration:none;font-weight:bold;">← Página principal</a>
+  <script>
+    let nota = Number(prompt("Introduce la nota del examen:"));
+
+    if (nota >= 9) {
+      alert("Sobresaliente");
+    } else if (nota >= 7) {
+      alert("Notable");
+    } else if (nota >= 6) {
+      alert("Bien");
+    } else if (nota >= 5) {
+      alert("Aprobado");
+    } else {
+      alert("Suspenso");
+    }
+  </script>
+</body>
+</html>
